@@ -4,7 +4,7 @@
   "name": "My Workspaces",
   "version": "1.0.0",
   "author": "arham",
-  "description": "Workspace number indicators",
+  "description": "Multi-monitor workspace indicator for the Omarchy bar. Shows workspaces 1–6 on the primary display and 7–12 on the secondary, with live focused, occupied, and empty states. Click any indicator to switch.",
   "kinds": [
     "bar-widget"
   ],
@@ -13,7 +13,7 @@
   },
   "barWidget": {
     "displayName": "My Workspaces",
-    "description": "Workspace number indicators",
+    "description": "Multi-monitor workspace indicator with live focused, occupied, and empty states.",
     "category": "Compositor",
     "allowMultiple": false
   },
