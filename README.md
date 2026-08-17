@@ -4,6 +4,15 @@ A multi-monitor workspace indicator plugin for [Omarchy](https://omarchy.org/).
 
 ![bar-widget](https://img.shields.io/badge/kind-bar--widget-blue)
 ![version](https://img.shields.io/badge/version-1.0.0-green)
+![license](https://img.shields.io/badge/license-MIT-orange)
+
+## Screenshots
+
+### Primary monitor (workspaces 1–6)
+![Primary monitor showing workspaces 1–6](screenshots/primary-monitor.png)
+
+### Secondary monitor (workspaces 7–12)
+![Secondary monitor showing workspaces 7–12](screenshots/secondary-monitor.png)
 
 ## What it does
 
